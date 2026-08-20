@@ -1,2 +1,3 @@
-# ecom-ai-tools
-Decision-layer reviews of AI tools for ecommerce operators. Public GitHub Pages site.
+# Ecom AI Tools
+
+Live static site: https://apwapi.github.io/ecom-ai-tools/

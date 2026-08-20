@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://apwapi.github.io/ecom-ai-tools/sitemap.xml
